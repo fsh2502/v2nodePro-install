@@ -1,6 +1,6 @@
 # v2nodePro — hướng dẫn cài đặt và sử dụng
 
-v2nodePro là chương trình chạy node kết nối với panel V2Board tương thích. Tên chương trình và dịch vụ sau khi cài là `v2node`. Bản phát hành mới nhất là [v0.3.7](https://github.com/fsh2502/v2nodePro-install/releases/tag/v0.3.7), sử dụng Xray Core 26.7.28.
+v2nodePro là chương trình chạy node kết nối với panel V2Board tương thích. Tên chương trình và dịch vụ sau khi cài là `v2node`. Bản phát hành mới nhất là [v0.3.8](https://github.com/fsh2502/v2nodePro-install/releases/tag/v0.3.8), sử dụng Xray Core 26.11.9.
 
 Repository này chứa script cài đặt, cấu hình mẫu và tài liệu. Các gói chạy nằm trong [GitHub Releases](https://github.com/fsh2502/v2nodePro-install/releases); repository cài đặt không chứa mã Go của ứng dụng.
 
@@ -18,7 +18,7 @@ Chạy lệnh sau trên máy chủ Linux bằng quyền `root`:
 wget -N https://raw.githubusercontent.com/fsh2502/v2nodePro-install/main/script/install.sh && bash install.sh
 ```
 
-Script tìm bản phát hành mới nhất, tải gói phù hợp cùng file SHA-256, kiểm tra checksum rồi mới thay bản đang cài. Khi cần chọn bản cụ thể, tải script và chạy `bash install.sh v0.3.7` thay cho lệnh cài nhanh.
+Script tìm bản phát hành mới nhất, tải gói phù hợp cùng file SHA-256, kiểm tra checksum rồi mới thay bản đang cài. Khi cần chọn bản cụ thể, tải script và chạy `bash install.sh v0.3.8` thay cho lệnh cài nhanh.
 
 Lần cài đầu, script hỏi có muốn tạo `/etc/v2node/config.json` hay không. Chọn `y` và nhập địa chỉ panel, Node ID, API key. Nếu bỏ qua, file cấu hình mẫu sẽ được tạo; hãy sửa các giá trị mẫu trước khi dùng node.
 
@@ -67,7 +67,7 @@ Sau khi cài, chạy `v2node config` để sửa file bằng `vi` và khởi đ�
 | `v2node enable` / `v2node disable` | Bật hoặc tắt khởi động cùng hệ thống. |
 | `v2node version` | Xem phiên bản đang cài. |
 | `v2node update` | Cập nhật lên bản phát hành mới nhất. |
-| `v2node update v0.3.7` | Cài hoặc cập nhật đúng phiên bản được chỉ định. |
+| `v2node update v0.3.8` | Cài hoặc cập nhật đúng phiên bản được chỉ định. |
 
 Nếu node không hoạt động, kiểm tra `v2node status`, sau đó xem `v2node log`; đối chiếu địa chỉ panel, Node ID và API key trong `/etc/v2node/config.json`. Trên hệ thống dùng `systemd`, cũng có thể xem `systemctl status v2node` và `journalctl -u v2node.service -e --no-pager`.
 

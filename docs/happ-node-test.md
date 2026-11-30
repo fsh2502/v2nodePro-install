@@ -1,4 +1,4 @@
-# Chạy thử Xray 26.7.28 với Happ
+# Chạy thử Xray 26.11.9 với Happ
 
 Các gói `v2node-*.zip` chứa binary, GeoIP/GeoSite đầy đủ, cấu hình mẫu,
 manifest SHA-256 và hướng dẫn này. Không cần cài Go trên VPS.
@@ -36,7 +36,7 @@ chmod 600 config.json
 ./v2node server -c ./config.json
 ```
 
-`version` phải báo `Xray Core: 26.7.28`. Giữ nguyên `geoip.dat` và
+`version` phải báo `Xray Core: 26.11.9`. Giữ nguyên `geoip.dat` và
 `geosite.dat` cạnh binary; Xray tự tìm dữ liệu trong thư mục executable.
 Nhấn Ctrl+C để dừng node thử. Trên Windows dùng `v2node.exe` tương ứng.
 
@@ -65,5 +65,5 @@ Dữ liệu lấy từ https://github.com/Loyalsoldier/v2ray-rules-dat, không p
 file mẫu hay dữ liệu rút gọn. Tham khảo repo nguồn về các nguồn dữ liệu
 và điều kiện sử dụng của chúng.
 
-Bản chính thức hiện tại là `v0.3.7`. Chi tiết migration và rollback:
-`xray-26.7.28-upgrade.md`.
+Bản chính thức hiện tại là `v0.3.8`. Chi tiết migration và rollback:
+`xray-26.11.9-upgrade.md`.
