@@ -65,5 +65,5 @@ Dữ liệu lấy từ https://github.com/Loyalsoldier/v2ray-rules-dat, không p
 file mẫu hay dữ liệu rút gọn. Tham khảo repo nguồn về các nguồn dữ liệu
 và điều kiện sử dụng của chúng.
 
-Bản chính thức hiện tại là `v0.3.8`. Chi tiết migration và rollback:
+Bản chính thức hiện tại là `v0.3.9`. Chi tiết migration và rollback:
 `xray-26.11.9-upgrade.md`.
